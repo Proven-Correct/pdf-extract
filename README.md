@@ -93,14 +93,14 @@ on PyPI. Anyone can download them; no credentials are needed.
 Depend on a wheel by its URL. uv records the wheel's hash in `uv.lock`:
 
 ```sh
-uv add "pdf-extract @ https://github.com/Proven-Correct/pdf-extract/releases/download/v0.1.1/pdf_extract-0.1.1-cp313-abi3-manylinux_2_28_x86_64.whl"
+uv add "pdf-extract @ https://github.com/Proven-Correct/pdf-extract/releases/download/v0.1.2/pdf_extract-0.1.2-cp313-abi3-manylinux_2_28_x86_64.whl"
 ```
 
 With pip, pin the hash from the release's `SHA256SUMS` in a requirements file
 and install with `pip install --require-hashes -r requirements.txt`:
 
 ```text
-pdf-extract @ https://github.com/Proven-Correct/pdf-extract/releases/download/v0.1.1/pdf_extract-0.1.1-cp313-abi3-manylinux_2_28_x86_64.whl --hash=sha256:<from SHA256SUMS>
+pdf-extract @ https://github.com/Proven-Correct/pdf-extract/releases/download/v0.1.2/pdf_extract-0.1.2-cp313-abi3-manylinux_2_28_x86_64.whl --hash=sha256:<from SHA256SUMS>
 ```
 
 A URL names one platform's wheel. To support several, give one line per

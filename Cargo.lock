@@ -701,7 +701,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-core"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "criterion",
  "flate2",
@@ -730,7 +730,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-ocr"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "libc",
  "loom",
@@ -747,7 +747,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-python"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "pdf-extract-core",
  "pdf-extract-ocr",
@@ -758,7 +758,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-render"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "criterion",
  "flate2",
@@ -777,7 +777,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-tesseract-sys"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "cc",
  "cmake",
@@ -792,7 +792,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-extract-testkit"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "flate2",
  "hayro-syntax",
